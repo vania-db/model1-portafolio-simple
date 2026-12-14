@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Vania Dominguez — Portfolio BTS SIO SLAM · E5</title>
+<meta name="claude:search" content="Portfolio d’une étudiante en BTS SIO option SLAM pour l’épreuve E5 (Support et mise à disposition de services informatiques). Parcours, tableau de synthèse des réalisations, projets filtrables en cartes retournables, compétences du bloc, veille et contact. Thème sombre violet futuriste.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#07060f;--bg2:#0f0c1d;--card:rgba(255,255,255,.04);--bd:rgba(167,139,250,.18);--tx:#f3f0ff;--mu:#a59fc2;--ac:#8b5cf6;--ac2:#c4b5fd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f3ff;--bg2:#ece7fb;--card:rgba(255,255,255,.7);--bd:rgba(109,40,217,.2);--tx:#1b1533;--mu:#5b5478;--ac:#6d28d9;--ac2:#5b21b6}}
+:root[data-theme="light"]{--bg:#f6f3ff;--bg2:#ece7fb;--card:rgba(255,255,255,.7);--bd:rgba(109,40,217,.2);--tx:#1b1533;--mu:#5b5478;--ac:#6d28d9;--ac2:#5b21b6}
+:root[data-theme="dark"]{--bg:#07060f}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 500px at 80% -10%,rgba(139,92,246,.28),transparent 60%),radial-gradient(700px 400px at 0% 30%,rgba(59,130,246,.12),transparent 60%),var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--bd)}
+.nav{max-width:1100px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.04em}.brand small{display:block;font-weight:500;color:var(--mu);font-size:11px;letter-spacing:.14em}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mu);text-decoration:none;font-size:13px;padding:6px 12px;border-radius:99px}
+nav a:hover,nav a.on{color:var(--tx);background:rgba(139,92,246,.2)}
+main{max-width:1100px;margin:auto;padding:40px 20px 120px}
+.view{display:none;animation:in .5s ease}.view.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.tag{display:inline-block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ac2);border:1px solid var(--bd);border-radius:99px;padding:4px 14px;background:var(--card)}
+h1{font-size:clamp(2.4rem,7vw,5rem);line-height:1;margin:16px 0;font-weight:900;text-transform:uppercase;background:linear-gradient(120deg,var(--tx),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);margin:8px 0 8px;text-transform:uppercase;font-weight:800}
+h3{margin:0 0 6px}p{color:var(--mu);margin:0 0 12px}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;min-height:55vh}
+.avatar{width:min(260px,70%);aspect-ratio:1;margin:auto;border-radius:50%;display:grid;place-items:center;font-size:4rem;font-weight:900;background:radial-gradient(circle,var(--ac),#1e1b4b);box-shadow:0 0 60px rgba(139,92,246,.5);animation:zoom 5s ease-in-out infinite}
+@keyframes zoom{50%{transform:scale(1.07)}}
+.btn{display:inline-block;border:1px solid var(--bd);color:var(--tx);background:var(--card);padding:11px 22px;border-radius:99px;font:700 12px/1 inherit;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;margin:0 8px 8px 0}
+.btn.p{background:linear-gradient(135deg,#8b5cf6,#6d28d9);border-color:transparent;color:#fff;box-shadow:0 8px 30px rgba(139,92,246,.4)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px;backdrop-filter:blur(6px)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{font-size:10.5px;font-weight:700;letter-spacing:.06em;padding:3px 9px;border-radius:99px;background:rgba(139,92,246,.18);color:var(--ac2)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.filters button{font:700 12px inherit;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 16px;border-radius:99px;cursor:pointer}
+.filters button.on{background:var(--ac);border-color:transparent;color:#fff}
+.flip{perspective:1000px;height:300px}
+.fi{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.flip:hover .fi,.flip:focus-within .fi,.flip.t .fi{transform:rotateY(180deg)}
+.f,.b{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;border:1px solid var(--bd);padding:18px;overflow:hidden;display:flex;flex-direction:column}
+.f{background:var(--card)}.f h3{font-size:1.05rem;text-transform:uppercase}.f p{font-size:13px;margin-bottom:6px}
+.f .meta{font-size:10px;letter-spacing:.16em;color:var(--ac2);font-weight:800}
+.b{transform:rotateY(180deg);background:linear-gradient(160deg,#2e1065,#0b0820);align-items:center;justify-content:center;text-align:center;gap:10px;color:#fff}
+.b .ph{font-size:11px;letter-spacing:.2em;opacity:.7}.b h3{text-transform:uppercase;color:var(--ac2)}
+.dots{display:flex;gap:6px;margin-top:auto}.dots i{font-style:normal;font-size:10px;font-weight:800;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:rgba(139,92,246,.22);color:var(--ac2)}
+.scroll{overflow-x:auto;border-radius:14px;border:1px solid var(--bd)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:13px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ac2);background:var(--card)}
+td.c{text-align:center;color:var(--ac2);font-weight:900}
+.warn{border-left:3px solid var(--ac);padding:12px 16px;background:var(--card);border-radius:0 12px 12px 0;font-size:14px;color:var(--mu);margin:16px 0}
+.comp{display:grid;gap:14px}
+.comp details{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 20px}
+.comp summary{cursor:pointer;font-weight:800;list-style:none}.comp summary span{color:var(--ac2);margin-right:10px}
+.comp ul{color:var(--mu);margin:10px 0 0;padding-left:20px;font-size:14px}
+form{display:grid;gap:10px;max-width:560px}
+input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
+.fl{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;z-index:25}
+.fl a,.up{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--bd);color:var(--ac2);text-decoration:none;font-size:12px;font-weight:800;cursor:pointer}
+.fl a:hover{background:var(--ac);color:#fff}
+.right{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;align-items:flex-end;z-index:25}
+.up{border-radius:50%;background:var(--ac);color:#fff;border:0;font-size:18px;display:none}
+footer{text-align:center;color:var(--mu);font-size:12px;padding:24px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.avatar{order:-1;width:150px}.fl{display:none}}
+@media print{header,.fl,.right,footer{display:none}.view{display:block!important;page-break-after:always}body{background:#fff;color:#000}p,td,th{color:#000}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<div class="brand">VANIA DOMINGUEZ<small>BTS SIO · SLAM · ÉPREUVE E5</small></div>
+<nav id="nav"></nav></div></header>
+
+<main>
+<section class="view" id="accueil">
+ <div class="hero"><div>
+  <span class="tag">Portfolio · Épreuve E5</span>
+  <h1>Mon portfolio</h1>
+  <p>Étudiante en BTS SIO option SLAM, passionnée par le développement web, la cybersécurité et la conformité RGPD. Ce portfolio retrace mon parcours de professionnalisation et présente mes réalisations professionnelles, organisées selon le bloc « Support et mise à disposition de services informatiques ».</p>
+  <a class="btn p" href="#realisations">Voir les réalisations</a><a class="btn" href="#tableau">Tableau de synthèse</a><a class="btn" href="#contact">Me contacter</a>
+ </div><div class="avatar" aria-hidden="true">VD</div></div>
+ <div class="grid" style="margin-top:30px">
+  <div class="card"><h3>03+</h3><p>projets SLAM</p></div>
+  <div class="card"><h3>03+</h3><p>projets Cyber / RGPD</p></div>
+  <div class="card"><h3>6 / 6</h3><p>compétences du bloc E5 couvertes</p></div>
+ </div>
+</section>
+
+<section class="view" id="parcours">
+ <span class="tag">Parcours de professionnalisation</span><h2>Parcours, expériences et vision</h2>
+ <div class="grid">
+  <div class="card"><h3>Formation</h3><p><b>BTS SIO — option SLAM</b> (Solutions logicielles et applications métiers). Web, bases de données, sécurité, documentation et service utilisateur.</p><div class="chips"><span class="chip">[Établissement]</span><span class="chip">[Années]</span></div></div>
+  <div class="card"><h3>Stages / alternance</h3><p>[Entreprise 1 — dates, missions]<br>[Entreprise 2 — dates, missions]</p><div class="chips"><span class="chip">Attestations à joindre</span></div></div>
+  <div class="card"><h3>Langues</h3><div class="chips"><span class="chip">Espagnol</span><span class="chip">Français</span><span class="chip">Anglais</span></div></div>
+  <div class="card"><h3>Mission</h3><p>Fournir des solutions technologiques sûres, innovantes et durables, alignées sur les besoins du client.</p></div>
+  <div class="card"><h3>Vision</h3><p>Devenir une référence en cybersécurité, IA et cloud, en promouvant l’excellence technique et la responsabilité écologique.</p></div>
+  <div class="card"><h3>Environnement technologique</h3><p>HTML/CSS/JavaScript, PHP/PDO, SQL/MySQL, Python, Git/GitHub, WampServer, phpMyAdmin, WordPress, Looping, UML.</p></div>
+ </div>
+</section>
+
+<section class="view" id="tableau">
+ <span class="tag">Annexe VI-1</span><h2>Tableau de synthèse</h2>
+ <p>Il récapitule chaque réalisation, sa période, ses productions et les compétences mobilisées. Le modèle officiel (.xlsx) est fourni dans la circulaire d’organisation : à reporter ici et à apporter le jour de l’épreuve.</p>
+ <div class="scroll"><table id="syn"></table></div>
+ <div class="warn">Les périodes et les correspondances compétences ↔ réalisations sont des propositions à valider avec tes enseignants.</div>
+ <button class="btn" onclick="window.print()" id="pb">Exporter</button>
+</section>
+
+<section class="view" id="realisations">
+ <span class="tag">Réalisations professionnelles</span><h2>Cartes de projets</h2>
+ <p>Survole une carte (ou touche-la sur mobile) pour voir la couverture et ouvrir le projet dans un nouvel onglet.</p>
+ <div class="filters" id="flt"></div>
+ <div class="grid" id="prj"></div>
+</section>
+
+<section class="view" id="competences">
+ <span class="tag">Bloc E5</span><h2>Compétences mobilisées</h2>
+ <p>Les six compétences du bloc « Support et mise à disposition de services informatiques », avec les indicateurs de performance évalués.</p>
+ <div class="comp" id="cmp"></div>
+</section>
+
+<section class="view" id="veille">
+ <span class="tag">Veille technologique</span><h2>Suivre, tester, comprendre</h2>
+ <div class="grid">
+  <div class="card"><h3>Web</h3><p>Frameworks modernes, performance, accessibilité et nouvelles pratiques front-end.</p></div>
+  <div class="card"><h3>Cyber</h3><p>Vulnérabilités, authentification, hygiène numérique et mises à jour de sécurité.</p></div>
+  <div class="card"><h3>IA</h3><p>Outils d’IA, prompting, automatisation et impacts sur le développement web.</p></div>
+ </div>
+ <div class="warn">À compléter : sources suivies (flux RSS, newsletters, ANSSI, CNIL…), outil de veille, fréquence et 2–3 exemples datés de synthèses.</div>
+</section>
+
+<section class="view" id="contact">
+ <span class="tag">Contact</span><h2>Me contacter</h2>
+ <div class="grid">
+  <div class="card"><h3>Localisation</h3><p>Occitanie, France</p><h3>Email</h3><p><a style="color:var(--ac2)" href="mailto:dbdobo@proton.me">dbdobo@proton.me</a></p>
+   <h3>Réseaux</h3><div class="chips"><a class="chip" href="https://www.linkedin.com/in/vania-dominguez-ew7" target="_blank" rel="noopener">LinkedIn</a><a class="chip" href="https://github.com/vania-db" target="_blank" rel="noopener">GitHub</a></div></div>
+  <div class="card"><h3>Envoyer un message</h3>
+   <form id="cf"><input placeholder="Nom" required><input type="email" placeholder="Email" required><input placeholder="Sujet"><textarea rows="4" placeholder="Votre message" required></textarea>
+   <label style="font-size:13px;color:var(--mu)"><input type="checkbox" required style="width:auto"> J’accepte que mes données soient utilisées uniquement pour être recontactée (RGPD).</label>
+   <button class="btn p" type="submit">Envoyer</button><p id="ok" style="display:none">Merci ! Le formulaire est une démonstration : branche-le à un service (Formspree, etc.) pour un envoi réel.</p></form></div>
+ </div>
+</section>
+
+<section class="view" id="legal">
+ <span class="tag">Conformité</span><h2>Informations légales et RGPD</h2>
+ <div class="grid">
+  <div class="card"><h3>Éditeur du site</h3><p>Vania Dominguez — portfolio personnel BTS SIO. Contact : dbdobo@proton.me</p></div>
+  <div class="card"><h3>Hébergement</h3><p>GitHub Pages (plateforme de publication statique).</p></div>
+  <div class="card"><h3>Protection des données</h3><p>Les données du formulaire servent uniquement à répondre au message. Droits d’accès, de rectification et de suppression sur demande par e-mail.</p></div>
+  <div class="card"><h3>CNIL / RGPD</h3><p>Collecte limitée au strict nécessaire, traitement transparent, proportionné et sécurisé.</p></div>
+ </div>
+</section>
+</main>
+
+<div class="fl"><a href="https://www.linkedin.com/in/vania-dominguez-ew7" target="_blank" rel="noopener" title="LinkedIn">in</a><a href="https://github.com/vania-db" target="_blank" rel="noopener" title="GitHub">GH</a><a href="mailto:dbdobo@proton.me" title="Mail">@</a></div>
+<div class="right"><button class="up" id="up" aria-label="Haut de page">↑</button><a class="btn p" href="#contact" style="margin:0">Me contacter</a></div>
+<footer>© 2026 Vania Dominguez — BTS SIO SLAM · Épreuve E5 · <a href="#legal" style="color:var(--ac2)">Mentions légales</a></footer>
+
+<script>
+var C=[
+["C1","Gérer le patrimoine informatique",["Recenser et identifier les ressources numériques","Exploiter référentiels, normes et standards","Mettre en place et vérifier les niveaux d’habilitation","Vérifier la continuité d’un service","Gérer des sauvegardes (restauration testée)","Vérifier le respect des règles d’utilisation"]],
+["C2","Répondre aux incidents et aux demandes d’assistance et d’évolution",["Collecter, suivre et orienter des demandes","Traiter des demandes réseau, système, applicatifs","Utiliser un outil de gestion de parc et d’incidents","Rédiger un compte rendu d’intervention clair"]],
+["C3","Développer la présence en ligne de l’organisation",["Valoriser l’image de l’organisation (cadre juridique)","Référencer les services en ligne et mesurer leur visibilité","Faire évoluer un site web exploitant les données de l’organisation","Mentions légales accessibles et conformes"]],
+["C4","Travailler en mode projet",["Analyser objectifs et organisation du projet","Planifier les activités (découpage en tâches réaliste)","Évaluer les indicateurs de suivi et analyser les écarts","Documenter le projet, livrables conformes"]],
+["C5","Mettre à disposition des utilisateurs un service informatique",["Réaliser les tests d’intégration et d’acceptation","Déployer un service","Accompagner les utilisateurs (support d’information)","Produire un rapport de test"]],
+["C6","Organiser son développement professionnel",["Mettre en place son environnement d’apprentissage personnel","Mettre en œuvre une veille informationnelle régulière","Gérer son identité professionnelle (réseau pro visible)","Développer son projet professionnel"]]];
+var P=[
+["Canal du Midi","Site vitrine responsive","Maquette HTML/CSS avec Bootstrap pour un site vitrine structuré et adapté aux mobiles.",["SLAM","Design"],["HTML5","CSS3","Bootstrap"],[3,4],"[période]"],
+["Fenouatech","Support et services informatiques","Base de données et automatisation de tâches SQL/PHP pour un projet orienté support SI.",["SLAM"],["PHP","PDO","SQL","WampServer"],[1,2,5],"[période]"],
+["Nutripattes","Application de gestion","Application web avec base SQL, interfaces utilisateur, MCD/MLD, UML et Kanban.",["SLAM","Gestion"],["PHP","MySQL","UML","Kanban"],[4,5],"[période]"],
+["Projet final PHP","Application web complète","Application dynamique PHP/PDO connectée à une base, avec documentation technique (README).",["SLAM"],["PHP","PDO","MySQL","GitHub"],[4,5],"[période]"],
+["Mouthoumet","Audit technique et refonte","Audit de performance, conformité RGPD, SEO et recommandations d’amélioration d’un site.",["Cyber","Design","Gestion"],["Audit","RGPD","SEO","PageSpeed"],[3,1],"[période]"],
+["Permabook","Mise en conformité RGPD","Conformité d’un site e-commerce fictif avec kit RGPD, analyse des risques et PIA.",["Cyber","Gestion"],["RGPD","PIA","Consentement"],[1,3],"[période]"],
+["Simulateur de réussite BTS","Outil interactif","Outil JavaScript manipulant le DOM pour simuler les probabilités de réussite.",["SLAM"],["JavaScript","DOM","Simulation"],[5],"[période]"],
+["Simulateur d’attaques","Cyber pédagogique","Sensibilisation aux attaques par dictionnaire et force brute en environnement contrôlé.",["Cyber","IA / Outils"],["Python","cURL","SSL/TLS"],[5,2],"[période]"],
+["Atelier Cyber","Sensibilisation en entreprise","Atelier pour employeurs et collaborateurs sur risques cyber, RGPD et bons réflexes.",["Cyber","Gestion"],["ANSSI","CNIL","PSSI"],[2,5],"[période]"],
+["Mini site WordPress","Projet personnel","Site vitrine responsive avec pages Accueil, Services, À propos et Contact.",["SLAM","Design"],["WordPress","CMS","SEO"],[3],"[période]"],
+["Contenus digitaux","Gestion de contenu PDF / e-commerce","Structuration de l’offre et présentation de ressources numériques.",["Design","Gestion"],["PDF","Veille","Rédaction"],[3],"[période]"],
+["Identité numérique","Mission de sensibilisation","Enjeux de réputation, preuve électronique, risques cyber et protection juridique.",["Cyber","Gestion"],["Open Badge","Veille juridique"],[6],"[période]"]];
+var $=function(s){return document.querySelector(s)};
+$("#cmp").innerHTML=C.map(function(c){return '<details><summary><span>'+c[0]+'</span>'+c[1]+'</summary><ul>'+c[2].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></details>'}).join('');
+$("#syn").innerHTML='<tr><th>Réalisation</th><th>Période</th><th>Productions</th>'+C.map(function(c){return '<th>'+c[0]+'</th>'}).join('')+'</tr>'+P.map(function(p){return '<tr><td><b>'+p[0]+'</b><br><span style="color:var(--mu)">'+p[1]+'</span></td><td>'+p[6]+'</td><td>'+p[4].join(', ')+'</td>'+C.map(function(c,i){return '<td class="c">'+(p[5].indexOf(i+1)>-1?'●':'')+'</td>'}).join('')+'</tr>'}).join('');
+var cats=["Tous","SLAM","Cyber","Design","Gestion","IA / Outils"];
+$("#flt").innerHTML=cats.map(function(c,i){return '<button class="'+(i?'':'on')+'" data-c="'+c+'">'+c+'</button>'}).join('');
+function draw(f){$("#prj").innerHTML=P.filter(function(p){return f=="Tous"||p[3].indexOf(f)>-1}).map(function(p){return '<div class="flip" tabindex="0" onclick="this.classList.toggle(\'t\')"><div class="fi"><div class="f"><div class="meta">'+p[3].join(' · ').toUpperCase()+'</div><h3>'+p[0]+'</h3><b style="font-size:13px">'+p[1]+'</b><p>'+p[2]+'</p><div class="chips">'+p[4].map(function(t){return '<span class="chip">'+t+'</span>'}).join('')+'</div><div class="dots">'+p[5].map(function(k){return '<i title="'+C[k-1][1]+'">C'+k+'</i>'}).join('')+'</div></div><div class="b"><div class="ph">COUVERTURE PROJET</div><h3>'+p[0]+'</h3><a class="btn p" href="#" target="_blank" rel="noopener" onclick="event.stopPropagation()">Voir le projet</a></div></div></div>'}).join('')}
+draw("Tous");
+$("#flt").onclick=function(e){var b=e.target.closest("button");if(!b)return;document.querySelectorAll("#flt button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");draw(b.dataset.c)};
+var V=[["accueil","Accueil"],["parcours","Parcours"],["tableau","Tableau"],["realisations","Réalisations"],["competences","Compétences"],["veille","Veille"],["contact","Contact"]];
+$("#nav").innerHTML=V.map(function(v){return '<a href="#'+v[0]+'">'+v[1]+'</a>'}).join('');
+function route(){var h=(location.hash||"#accueil").slice(1);if(!document.getElementById(h))h="accueil";document.querySelectorAll(".view").forEach(function(s){s.classList.toggle("on",s.id==h)});document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")=="#"+h)});window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+$("#up").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+window.addEventListener("scroll",function(){$("#up").style.display=window.scrollY>300?"grid":"none"});
+$("#cf").onsubmit=function(e){e.preventDefault();$("#ok").style.display="block"};
+$("#pb").style.display="none";
+</script>
+</body>
+</html>
